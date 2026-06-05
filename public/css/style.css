@@ -497,3 +497,98 @@ footer{
 
     opacity: 0.95;
 }
+
+/* ================= MEJORAS VISUALES FORMULARIO ================= */
+
+.formulario-contacto{
+
+    background-color: #fafafa;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+}
+
+.grupo-formulario input,
+.grupo-formulario textarea{
+
+    transition: all 0.3s ease;
+}
+
+.grupo-formulario input:hover,
+.grupo-formulario textarea:hover{
+
+    border-color: #8f1d2c;
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario textarea:focus{
+
+    transform: translateY(-2px);
+
+    box-shadow: 0px 4px 10px rgba(107,15,26,0.15);
+}
+
+.btn-enviar{
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    font-size: 15px;
+}
+
+.btn-enviar:hover{
+
+    box-shadow: 0px 6px 15px rgba(107,15,26,0.35);
+
+    transform: translateY(-2px);
+}
+
+.card ul{
+
+    padding-left: 20px;
+}
+
+.card ul li{
+
+    margin-bottom: 10px;
+
+    line-height: 1.7;
+}
+
+/* ================= TARJETA INFORMACION CONTACTO ================= */
+
+.card{
+
+    transition: all 0.3s ease;
+}
+
+.card:hover{
+
+    transform: translateY(-5px);
+
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+}
+
+.card h3{
+
+    transition: 0.3s;
+}
+
+.card:hover h3{
+
+    color: #8f1d2c;
+}
+
+.card ul li{
+
+    transition: 0.3s;
+}
+
+.card:hover ul li{
+
+    transform: translateX(5px);
+}
