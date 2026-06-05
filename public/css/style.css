@@ -248,6 +248,18 @@ table tr:nth-child(even){
     background-color: #f8f8f8;
 }
 
+table tr:hover{
+
+    background-color: #f1e6e8;
+
+    transition: 0.3s;
+}
+
+table th{
+
+    letter-spacing: 1px;
+}
+
 /* ================= FORMULARIO ================= */
 
 form{
