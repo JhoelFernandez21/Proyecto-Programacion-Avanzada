@@ -23,17 +23,28 @@
 
         <div class="card">
 
-            <h3>
-                Objetivo Profesional
-            </h3>
+        <h3>
+            Objetivo Profesional
+        </h3>
 
-            <p>
+        <p>
 
-                Especializarme en desarrollo de software y crear
-                soluciones tecnológicas innovadoras para empresas
-                y organizaciones.
+            Mi objetivo profesional es desarrollarme como Ingeniero de Sistemas
+            especializado en desarrollo de software, arquitectura de aplicaciones
+            web y gestión de proyectos tecnológicos. Busco participar en proyectos
+            que aporten soluciones innovadoras, optimicen procesos organizacionales
+            y generen valor mediante el uso de tecnologías modernas.
 
-            </p>
+        </p>
+
+        <p>
+
+            Asimismo, me interesa fortalecer continuamente mis conocimientos en
+            desarrollo backend, bases de datos, metodologías ágiles, control de
+            versiones y herramientas colaborativas utilizadas en entornos
+            profesionales de desarrollo.
+
+        </p>
 
         </div>
 
