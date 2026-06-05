@@ -12,9 +12,49 @@
 
     <p class="texto-contacto">
 
-        Completa el formulario para comunicarte conmigo.
+    Completa el formulario para comunicarte conmigo.
 
-    </p>
+</p>
+
+<div class="card">
+
+    <h3>
+        Información de Contacto
+    </h3>
+
+    <ul>
+
+        <li>
+
+            Consultas académicas relacionadas con materias, proyectos
+            universitarios y actividades de Ingeniería de Sistemas.
+
+        </li>
+
+        <li>
+
+            Comunicación para colaboración en proyectos de desarrollo
+            web, programación y tecnologías de software.
+
+        </li>
+
+        <li>
+
+            Los mensajes recibidos serán revisados y respondidos de
+            acuerdo con la información proporcionada por el remitente.
+
+        </li>
+
+        <li>
+
+            Se recomienda completar correctamente todos los campos
+            para facilitar una respuesta adecuada y oportuna.
+
+        </li>
+
+    </ul>
+
+</div>
 
     {{-- MENSAJE GENERAL DE ERRORES --}}
 
