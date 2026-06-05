@@ -39,25 +39,48 @@
 
         <div class="card">
 
-            <h3>
-                Habilidades
-            </h3>
+    <h3>
+        Habilidades Técnicas
+    </h3>
 
-            <ul>
+    <ul>
 
-                <li>PHP y Laravel</li>
+        <li>Desarrollo de aplicaciones web con PHP y Laravel</li>
 
-                <li>HTML y CSS</li>
+        <li>Implementación de proyectos utilizando Symfony Framework</li>
 
-                <li>Programación Orientada a Objetos</li>
+        <li>Diseño de interfaces con HTML5, CSS3 y principios de UX/UI</li>
 
-                <li>Trabajo en Equipo</li>
+        <li>Modelado y administración de bases de datos MySQL</li>
 
-                <li>Documentación de Proyectos</li>
+        <li>Programación Orientada a Objetos (POO)</li>
 
-            </ul>
+        <li>Control de versiones mediante Git y GitHub</li>
 
-        </div>
+        <li>Desarrollo de sistemas bajo arquitectura MVC</li>
+
+        <li>Creación y consumo básico de APIs REST</li>
+
+        <li>Análisis, diseño y documentación de software</li>
+
+        <li>Resolución de problemas mediante algoritmos y estructuras de datos</li>
+
+        <li>Trabajo colaborativo en proyectos de desarrollo</li>
+
+        <li>Gestión y seguimiento de proyectos académicos de software</li>
+
+    </ul>
+
+    <p>
+
+        Actualmente me encuentro fortaleciendo mis conocimientos en
+        desarrollo web moderno, bases de datos, buenas prácticas de
+        programación y herramientas de control de versiones utilizadas
+        en entornos profesionales.
+
+    </p>
+
+</div>
 
         <div class="card">
 
