@@ -14,6 +14,31 @@
         Lista de materias correspondientes al semestre actual.
     </p>
 
+    <div class="card">
+
+    <h3>
+        Información Académica
+    </h3>
+
+    <p>
+
+        Las materias registradas corresponden a áreas fundamentales de la
+        Ingeniería de Sistemas, permitiendo fortalecer conocimientos en
+        programación, bases de datos, análisis de sistemas, desarrollo web
+        y gestión de proyectos tecnológicos.
+
+    </p>
+
+    <p>
+
+        El seguimiento de créditos, notas y estado académico permite evaluar
+        el rendimiento estudiantil y verificar el avance dentro del plan de
+        estudios de la carrera.
+
+    </p>
+
+</div>
+
     <table>
 
         <thead>
